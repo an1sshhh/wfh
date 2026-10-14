@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WFH One — the remote-work championship. Less commuting, more deep work, better output. Explore the benefits of working from home for software engineers." />
+  <title>WFH One — The Remote Work Championship</title>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ TOP UTILITY BAR ============ -->
+  <div class="utility-bar">
+    <div class="shell utility-bar__inner">
+      <nav class="utility-bar__links" aria-label="Utility">
+        <a href="#benefits">Benefits</a>
+        <a href="#compare">WFH vs Office</a>
+        <a href="#routine">Daily Routine</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="utility-bar__actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+        </button>
+        <a class="utility-bar__signin" href="#cta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+          <span>Sign In</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MAIN NAV ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="shell site-header__inner">
+      <a class="brand" href="#top" aria-label="WFH One home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 30"><path d="M2 22h8l6-14h9l-4 8h7l3-8h9l-6 14h8l4-8h8l-6 14H2z"/></svg>
+        </span>
+        <span class="brand__word">WFH&nbsp;One</span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="#benefits">Benefits</a>
+        <a href="#compare">Compare</a>
+        <a href="#routine">Routine</a>
+        <a href="#setup">Setup</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="site-header__cta">
+        <a class="btn btn--ghost" href="#cta">Get the guide</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1920&q=70"
+          alt="A developer's dark home workspace lit by a monitor"
+          fetchpriority="high" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="shell hero__inner">
+        <p class="eyebrow"><span class="dot"></span> Round 24 · Remote Season 2026</p>
+        <h1 class="hero__title">
+          <span>WORK FROM</span>
+          <strong>HOME</strong>
+          <span class="hero__title-sub">Championship</span>
+        </h1>
+        <p class="hero__lede">
+          No commute. No traffic. No crowded trains. Just the quiet, uninterrupted
+          track time that deep coding actually needs — and the hours back to spend
+          however you want.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#benefits">See the benefits</a>
+          <a class="btn btn--outline" href="#compare">WFH vs Office</a>
+        </div>
+
+        <ul class="hero__heroes" aria-label="Headline advantages">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h13l4-4-4-4H4"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg><span><b>0 min</b> daily commute</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8l5 3"/><circle cx="12" cy="12" r="9"/></svg><span><b>2+ hrs</b> won back each day</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4"/><path d="M14 4h6v6"/><path d="M4 12v8h8"/></svg><span><b>Deeper</b> focus blocks</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__chevron" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>SAVES COMMUTING TIME</span><i></i>
+        <span>NO TRAFFIC</span><i></i>
+        <span>NO CROWDED TRAINS</span><i></i>
+        <span>MORE DEEP-CODING FOCUS</span><i></i>
+        <span>LOWER DAILY EXPENSES</span><i></i>
+        <span>BETTER WORK-LIFE BALANCE</span><i></i>
+        <span>MORE UPSKILLING TIME</span><i></i>
+        <span>YOUR OWN DEV SETUP</span><i></i>
+        <span class="ticker__brand">WFH&nbsp;ONE</span><i></i>
+        <span>SAVES COMMUTING TIME</span><i></i>
+        <span>NO TRAFFIC</span><i></i>
+        <span>NO CROWDED TRAINS</span><i></i>
+        <span>MORE DEEP-CODING FOCUS</span><i></i>
+        <span>LOWER DAILY EXPENSES</span><i></i>
+        <span>BETTER WORK-LIFE BALANCE</span><i></i>
+        <span>MORE UPSKILLING TIME</span><i></i>
+        <span>YOUR OWN DEV SETUP</span><i></i>
+        <span class="ticker__brand">WFH&nbsp;ONE</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ STATS STRIP ============ -->
+    <section class="stats">
+      <div class="shell stats__grid">
+        <div class="stat">
+          <p class="stat__num" data-count="10" data-suffix=" hrs">0 hrs</p>
+          <p class="stat__label">Commute time reclaimed per week</p>
+        </div>
+        <div class="stat">
+          <p class="stat__num" data-count="0" data-suffix=" km">0 km</p>
+          <p class="stat__label">Travel on an average working day</p>
+        </div>
+        <div class="stat">
+          <p class="stat__num" data-count="8" data-suffix="">0</p>
+          <p class="stat__label">Reasons engineers go remote</p>
+        </div>
+        <div class="stat">
+          <p class="stat__num" data-count="100" data-suffix="%">0%</p>
+          <p class="stat__label">Your own keyboard, monitor, terminal</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS GRID ============ -->
+    <section class="section" id="benefits">
+      <div class="shell">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Featured</p>
+          <h2 class="section__title">Top benefits of WFH<span class="section__title-accent">for software engineers</span></h2>
+          <a class="section__link" href="#compare">Full breakdown <span aria-hidden="true">→</span></a>
+        </header>
+
+        <div class="card-grid">
+          <!-- Large lead card -->
+          <article class="news-card news-card--lead">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1400&q=65" alt="A desk beside a window in the morning light" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--red">01 · Time</span>
+              <h3>Saves commuting time</h3>
+              <p>No daily travel, traffic, or crowded trains. Bank the saved hours for sleep, the gym, DSA practice, or personal projects.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=65" alt="Code on a screen in a dim room" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--red">02 · Focus</span>
+              <h3>Better focus for deep coding</h3>
+              <p>Debugging production issues, reading unfamiliar code, and designing solutions need uninterrupted concentration. A quieter room helps.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=65" alt="A simple workspace with a notebook and coffee" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--dark">03 · Money</span>
+              <h3>Reduced expenses</h3>
+              <p>Save on commuting, office lunches, coffee, and the small daily costs that quietly add up across the month.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=65" alt="A team collaborating over laptops" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--dark">04 · Balance</span>
+              <h3>Better work-life balance</h3>
+              <p>More flexibility for meals, exercise, adequate sleep, and time with family — without rearranging your whole day.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=65" alt="A study group working together around a table" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--dark">05 · Growth</span>
+              <h3>More time for upskilling</h3>
+              <p>Invest the saved commute in DSA, system design, backend work, and interview prep without stretching your day out.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=65" alt="A mechanical keyboard and monitor on a clean desk" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--dark">06 · Setup</span>
+              <h3>Your own development setup</h3>
+              <p>Your preferred keyboard, monitor arrangement, terminal, and IDE — configured for long, comfortable coding sessions.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=65" alt="Two developers pairing on a difficult problem" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--dark">07 · Energy</span>
+              <h3>Less commuting fatigue</h3>
+              <p>Arriving at your desk without a tiring journey keeps your energy and patience steady while troubleshooting complex bugs.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=65" alt="A flexible home office with a laptop and plant" />
+            </div>
+            <div class="news-card__body">
+              <span class="tag tag--dark">08 · Life</span>
+              <h3>Flexibility for personal responsibilities</h3>
+              <p>Coordinate household needs and appointments more easily while still meeting your work commitments.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPARISON / STANDINGS ============ -->
+    <section class="section section--alt" id="compare">
+      <div class="shell">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Head to head</p>
+          <h2 class="section__title">Office vs WFH<span class="section__title-accent">for a software engineer</span></h2>
+        </header>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col" class="compare-table__factor">Factor</th>
+                <th scope="col" class="is-wfh">WFH</th>
+                <th scope="col">Office</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Deep coding</th>
+                <td class="is-wfh"><span class="pill pill--win">Often easier</span> with fewer interruptions</td>
+                <td>Depends on the office environment</td>
+              </tr>
+              <tr>
+                <th scope="row">Collaboration</th>
+                <td class="is-wfh">Calls, chat, screen sharing</td>
+                <td>Easier spontaneous discussions</td>
+              </tr>
+              <tr>
+                <th scope="row">Commute</th>
+                <td class="is-wfh"><span class="pill pill--win">None</span> — no travel time or cost</td>
+                <td>Travel time and cost</td>
+              </tr>
+              <tr>
+                <th scope="row">Learning</th>
+                <td class="is-wfh">Self-directed</td>
+                <td>Easier to observe teammates</td>
+              </tr>
+              <tr>
+                <th scope="row">Work-life balance</th>
+                <td class="is-wfh">More flexibility, but boundaries matter</td>
+                <td>Clearer separation for some people</td>
+              </tr>
+              <tr>
+                <th scope="row">Career visibility</th>
+                <td class="is-wfh">Requires proactive communication</td>
+                <td>More informal face time</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Remote work isn't a win on every axis — it just moves the effort from the road to your communication.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHY IT MATTERS / SPLIT ============ -->
+    <section class="section" id="setup">
+      <div class="shell split">
+        <div class="split__media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1587440871875-191322ee64b0?auto=format&fit=crop&w=1200&q=65" alt="A warm home office corner with a large monitor" />
+          <span class="split__badge">Your setup, your rules</span>
+        </div>
+        <div class="split__body">
+          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Why it matters for you</p>
+          <h2 class="section__title section__title--left">Built for payment integrations and backend work</h2>
+          <p>
+            Debugging payment flows, reviewing API responses, working through integration
+            documentation, and investigating complex issues all benefit from long, quiet
+            stretches where nothing interrupts your thread.
+          </p>
+          <ul class="check-list">
+            <li>Fewer notifications breaking your debugging flow</li>
+            <li>Room to read integration docs end to end</li>
+            <li>A stable environment for reproducing tricky bugs</li>
+            <li>Screen-sharing sessions that stay focused on the problem</li>
+          </ul>
+          <a class="btn btn--primary" href="#routine">Build the routine</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ROUTINE ============ -->
+    <section class="section section--alt" id="routine">
+      <div class="shell">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--dark"><span class="dot"></span> The race plan</p>
+          <h2 class="section__title">Turn the saved commute<span class="section__title-accent">into a sustainable routine</span></h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__time">30–45 min</span>
+            <h3>DSA or interview preparation</h3>
+            <p>A short, consistent block beats an exhausting marathon crammed in after work.</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__time">30–60 min</span>
+            <h3>Gym or other exercise</h3>
+            <p>The movement you used to get walking to a station — made deliberate and better.</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__time">Focus block</span>
+            <h3>Complex development tasks</h3>
+            <p>Reserve your sharpest hours for debugging and designing the hard parts.</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__time">Adequate rest</span>
+            <h3>Sleep — not more work</h3>
+            <p>Avoid turning saved commute time into additional working hours. That's the trap.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ QUOTE / CALLOUT ============ -->
+    <section class="callout">
+      <div class="shell callout__inner">
+        <svg class="callout__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7H6a3 3 0 0 0-3 3v7h7v-7H7c0-1.7 1.3-3 3-3V7Zm11 0h-4a3 3 0 0 0-3 3v7h7v-7h-3c0-1.7 1.3-3 3-3V7Z"/></svg>
+        <p class="callout__text">
+          WFH doesn't automatically improve productivity. It works best with
+          <b>clear deliverables</b>, <b>good communication</b>, <b>reliable internet</b>,
+          and a <b>comfortable workspace</b>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="shell">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Pit wall</p>
+          <h2 class="section__title">Frequently asked<span class="section__title-accent">questions</span></h2>
+        </header>
+
+        <div class="faq">
+          <details class="faq__item" open>
+            <summary>Does WFH really improve productivity?</summary>
+            <p>Not on its own. It removes the commute and the interruptions that hurt deep work, but the gain only lands when you have clear deliverables, good communication, reliable internet, and a comfortable workspace.</p>
+          </details>
+          <details class="faq__item">
+            <summary>What about collaboration?</summary>
+            <p>Spontaneous desk conversations are harder remote. Calls, chat, and screen sharing cover most of it — but they need to be deliberate, and career visibility depends on proactive communication.</p>
+          </details>
+          <details class="faq__item">
+            <summary>How should I use the time I get back?</summary>
+            <p>Split it: 30–45 minutes on DSA or interview prep, 30–60 minutes on exercise, a protected focus block for the hardest task, and the rest on genuine rest — not extra working hours.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Is it the right fit for backend and payments work?</summary>
+            <p>It can be. Debugging payment flows, reviewing API responses, and working through integration docs all reward uninterrupted time, which a quiet home environment tends to offer.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="cta">
+      <div class="cta__media">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=1920&q=65" alt="An empty open-plan office at night" />
+        <div class="cta__scrim"></div>
+      </div>
+      <div class="shell cta__inner">
+        <h2>Ready to trade the commute<br />for the work?</h2>
+        <p>Get the WFH One checklist — deliverable-first habits, a focus-block routine, and a setup guide for engineers.</p>
+        <form class="cta__form" onsubmit="return false;">
+          <label class="sr-only" for="cta-email">Email address</label>
+          <input id="cta-email" type="email" placeholder="you@example.com" autocomplete="email" required />
+          <button class="btn btn--primary" type="submit">Get the checklist</button>
+        </form>
+        <p class="cta__fine">No commute required. Unsubscribe anytime.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="shell site-footer__top">
+      <div class="site-footer__brand">
+        <span class="brand__mark brand__mark--lg" aria-hidden="true">
+          <svg viewBox="0 0 64 30"><path d="M2 22h8l6-14h9l-4 8h7l3-8h9l-6 14h8l4-8h8l-6 14H2z"/></svg>
+        </span>
+        <span class="brand__word">WFH&nbsp;One</span>
+        <p>The remote-work championship — less commuting, more deep work.</p>
+        <div class="socials">
+          <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m11 9 4 3-4 3z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a>
+          <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.3-.2 4.5-1 4.5-4.5a3.5 3.5 0 0 0-1-2.4c.1-.3.4-1.2-.1-2.4 0 0-1.3-.4-4 1.2a9.5 9.5 0 0 0-4 0C6.2 3.8 4.9 4.2 4.9 4.2c-.5 1.2-.2 2.1-.1 2.4a3.5 3.5 0 0 0-1 2.4c0 3.5 2.2 4.3 4.5 4.5-.5.5-.5 1-.5 2V21"/></svg></a>
+        </div>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Benefits">
+        <h3>Benefits</h3>
+        <a href="#benefits">Commuting time</a>
+        <a href="#benefits">Deep-coding focus</a>
+        <a href="#benefits">Reduced expenses</a>
+        <a href="#benefits">Work-life balance</a>
+        <a href="#benefits">Upskilling time</a>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Compare">
+        <h3>Compare</h3>
+        <a href="#compare">WFH vs Office</a>
+        <a href="#compare">Collaboration</a>
+        <a href="#compare">Learning</a>
+        <a href="#compare">Career visibility</a>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Plan">
+        <h3>Plan</h3>
+        <a href="#routine">Daily routine</a>
+        <a href="#setup">Your setup</a>
+        <a href="#faq">FAQ</a>
+        <a href="#cta">Get the checklist</a>
+      </nav>
+    </div>
+
+    <div class="shell site-footer__bottom">
+      <p>&copy; <span id="year">2026</span> WFH One. An independent demo landing page. Not affiliated with Formula 1.</p>
+      <nav class="site-footer__legal" aria-label="Legal">
+        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a><a href="#">Credits</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
