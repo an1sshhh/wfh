@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://images.unsplash.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,700;1,900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,10 +17,10 @@
   <div class="utility-bar">
     <div class="shell utility-bar__inner">
       <nav class="utility-bar__links" aria-label="Utility">
-        <a href="#benefits">Benefits</a>
-        <a href="#compare">WFH vs Office</a>
-        <a href="#routine">Daily Routine</a>
-        <a href="#faq">FAQ</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#standings">Standings</a>
+        <a href="#benefits">Latest</a>
+        <a href="#faq">Pit wall</a>
       </nav>
       <div class="utility-bar__actions">
         <button class="icon-btn" aria-label="Search">
@@ -41,19 +41,20 @@
         <span class="brand__mark" aria-hidden="true">
           <svg viewBox="0 0 64 30"><path d="M2 22h8l6-14h9l-4 8h7l3-8h9l-6 14h8l4-8h8l-6 14H2z"/></svg>
         </span>
-        <span class="brand__word">WFH&nbsp;One</span>
+        <span class="brand__word">WFH&nbsp;ONE</span>
       </a>
 
       <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="#schedule">Schedule</a>
         <a href="#benefits">Benefits</a>
-        <a href="#compare">Compare</a>
-        <a href="#routine">Routine</a>
+        <a href="#standings">Standings</a>
         <a href="#setup">Setup</a>
+        <a href="#routine">Race plan</a>
         <a href="#faq">FAQ</a>
       </nav>
 
       <div class="site-header__cta">
-        <a class="btn btn--ghost" href="#cta">Get the guide</a>
+        <a class="btn btn--small" href="#cta">Get the guide</a>
       </div>
 
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
@@ -74,11 +75,13 @@
         <div class="hero__scrim"></div>
       </div>
 
+      <div class="hero__speed" aria-hidden="true"></div>
+
       <div class="shell hero__inner">
-        <p class="eyebrow"><span class="dot"></span> Round 24 · Remote Season 2026</p>
+        <p class="eyebrow"><span class="dot"></span> Round 24 · Home Grand Prix · 2026</p>
         <h1 class="hero__title">
-          <span>WORK FROM</span>
-          <strong>HOME</strong>
+          <span>Work from</span>
+          <strong>Home</strong>
           <span class="hero__title-sub">Championship</span>
         </h1>
         <p class="hero__lede">
@@ -89,45 +92,56 @@
 
         <div class="hero__actions">
           <a class="btn btn--primary" href="#benefits">See the benefits</a>
-          <a class="btn btn--outline" href="#compare">WFH vs Office</a>
+          <a class="btn btn--outline" href="#standings">View standings</a>
         </div>
 
         <ul class="hero__heroes" aria-label="Headline advantages">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h13l4-4-4-4H4"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg><span><b>0 min</b> daily commute</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8l5 3"/><circle cx="12" cy="12" r="9"/></svg><span><b>2+ hrs</b> won back each day</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4"/><path d="M14 4h6v6"/><path d="M4 12v8h8"/></svg><span><b>Deeper</b> focus blocks</span></li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h13l4-4-4-4H4"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg>
+            <span><b>0 min</b> daily commute</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8l5 3"/><circle cx="12" cy="12" r="9"/></svg>
+            <span><b>2+ hrs</b> won back each day</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4"/><path d="M14 4h6v6"/><path d="M4 12v8h8"/></svg>
+            <span><b>Deeper</b> focus blocks</span>
+          </li>
         </ul>
       </div>
 
       <div class="hero__chevron" aria-hidden="true"></div>
     </section>
 
+    <div class="checker" aria-hidden="true"></div>
+
     <!-- ============ TICKER ============ -->
     <div class="ticker" aria-hidden="true">
       <div class="ticker__track">
-        <span>SAVES COMMUTING TIME</span><i></i>
-        <span>NO TRAFFIC</span><i></i>
-        <span>NO CROWDED TRAINS</span><i></i>
-        <span>MORE DEEP-CODING FOCUS</span><i></i>
-        <span>LOWER DAILY EXPENSES</span><i></i>
-        <span>BETTER WORK-LIFE BALANCE</span><i></i>
-        <span>MORE UPSKILLING TIME</span><i></i>
-        <span>YOUR OWN DEV SETUP</span><i></i>
-        <span class="ticker__brand">WFH&nbsp;ONE</span><i></i>
-        <span>SAVES COMMUTING TIME</span><i></i>
-        <span>NO TRAFFIC</span><i></i>
-        <span>NO CROWDED TRAINS</span><i></i>
-        <span>MORE DEEP-CODING FOCUS</span><i></i>
-        <span>LOWER DAILY EXPENSES</span><i></i>
-        <span>BETTER WORK-LIFE BALANCE</span><i></i>
-        <span>MORE UPSKILLING TIME</span><i></i>
-        <span>YOUR OWN DEV SETUP</span><i></i>
-        <span class="ticker__brand">WFH&nbsp;ONE</span><i></i>
+        <span>Saves commuting time</span><i></i>
+        <span>No traffic</span><i></i>
+        <span>No crowded trains</span><i></i>
+        <span>More deep-coding focus</span><i></i>
+        <span>Lower daily expenses</span><i></i>
+        <span>Better work-life balance</span><i></i>
+        <span>More upskilling time</span><i></i>
+        <span>Your own dev setup</span><i></i>
+        <span class="ticker__brand">WFH&nbsp;One</span><i></i>
+        <span>Saves commuting time</span><i></i>
+        <span>No traffic</span><i></i>
+        <span>No crowded trains</span><i></i>
+        <span>More deep-coding focus</span><i></i>
+        <span>Lower daily expenses</span><i></i>
+        <span>Better work-life balance</span><i></i>
+        <span>More upskilling time</span><i></i>
+        <span>Your own dev setup</span><i></i>
+        <span class="ticker__brand">WFH&nbsp;One</span><i></i>
       </div>
     </div>
 
     <!-- ============ STATS STRIP ============ -->
-    <section class="stats">
+    <section class="stats" aria-label="Season statistics">
       <div class="shell stats__grid">
         <div class="stat">
           <p class="stat__num" data-count="10" data-suffix=" hrs">0 hrs</p>
@@ -148,23 +162,114 @@
       </div>
     </section>
 
-    <!-- ============ BENEFITS GRID ============ -->
-    <section class="section" id="benefits">
+    <!-- ============ RACE CALENDAR ============ -->
+    <section class="section" id="schedule">
       <div class="shell">
         <header class="section__head">
-          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Featured</p>
-          <h2 class="section__title">Top benefits of WFH<span class="section__title-accent">for software engineers</span></h2>
-          <a class="section__link" href="#compare">Full breakdown <span aria-hidden="true">→</span></a>
+          <div class="section__heading">
+            <p class="eyebrow"><span class="dot"></span> 2026 Season</p>
+            <h2 class="section__title">Race calendar<span class="section__title-accent">the remote season</span></h2>
+          </div>
+          <div class="section__actions">
+            <span class="section__hint">Swipe the grid</span>
+            <div class="slider-nav" aria-label="Calendar controls">
+              <button class="slider-btn" type="button" data-scroll="-1" aria-label="Previous races">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+              </button>
+              <button class="slider-btn" type="button" data-scroll="1" aria-label="Next races">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <div class="race-scroller" id="raceScroller" tabindex="0" role="region" aria-label="Race calendar, scroll horizontally">
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 01</span><span class="race-card__date">09 Mar</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M10 50C10 20 35 10 55 20s40-15 50 5-25 40-55 33S5 65 10 50Z"/></svg>
+            <h3>Focus <span>Grand Prix</span></h3>
+            <p>Deep Work Circuit</p>
+            <div class="race-card__meta"><span>09:30 · Lights out</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 02</span><span class="race-card__date">23 Mar</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M8 45C20 10 55 8 62 26s38-14 48 9-25 27-55 20S12 62 8 45Z"/></svg>
+            <h3>Zero Commute <span>Grand Prix</span></h3>
+            <p>No Traffic Ring</p>
+            <div class="race-card__meta"><span>09:00 · Lights out</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 03</span><span class="race-card__date">06 Apr</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M12 20c18-15 36-5 40 10s26-22 48-12 12 32-10 38-45 10-62-4S2 34 12 20Z"/></svg>
+            <h3>Balance <span>Grand Prix</span></h3>
+            <p>Home Straight Park</p>
+            <div class="race-card__meta"><span>18:00 · Race day</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 04</span><span class="race-card__date">20 Apr</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M15 55C5 35 25 12 48 15s20 25 42 18 25-28 12-30-22 5-30 15-30-8-40 8-2 30 13 29Z"/></svg>
+            <h3>Upskill <span>Grand Prix</span></h3>
+            <p>DSA Autodrome</p>
+            <div class="race-card__meta"><span>07:30 · Practice</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 05</span><span class="race-card__date">04 May</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M10 35c10-25 35-25 50-12s35-5 45 10-15 32-40 30S30 60 18 48 0 50 10 35Z"/></svg>
+            <h3>Setup <span>Grand Prix</span></h3>
+            <p>Mechanical Key Ring</p>
+            <div class="race-card__meta"><span>10:00 · Qualifying</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 06</span><span class="race-card__date">18 May</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M14 14c20 0 18 20 38 20s15-25 35-20 20 30 2 40-30 5-45-5S25 62 15 48 2 20 14 14Z"/></svg>
+            <h3>Energy <span>Grand Prix</span></h3>
+            <p>Fresh Legs Circuit</p>
+            <div class="race-card__meta"><span>08:00 · Race day</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 07</span><span class="race-card__date">01 Jun</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M8 52c15-5 12-30 32-32s20 20 40 15 30-22 22-25-20 12-25 22 15 25-2 28-22-15-37-8-12 25-25 20-20-20-5-20Z"/></svg>
+            <h3>Collaboration <span>Grand Prix</span></h3>
+            <p>Screen Share Street</p>
+            <div class="race-card__meta"><span>14:00 · Team session</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+
+          <article class="race-card">
+            <div class="race-card__top"><span class="race-card__round">Round 08</span><span class="race-card__date">15 Jun</span></div>
+            <svg class="race-card__track" viewBox="0 0 120 70" aria-hidden="true"><path d="M12 38c0-22 28-28 45-18s40 0 45 18-20 35-45 32S8 60 12 38Z"/></svg>
+            <h3>Rest <span>Grand Prix</span></h3>
+            <p>Sleep Lane Circuit</p>
+            <div class="race-card__meta"><span>22:30 · Parc fermé</span><span class="race-card__arrow" aria-hidden="true">→</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS GRID ============ -->
+    <section class="section section--alt" id="benefits">
+      <div class="shell">
+        <header class="section__head">
+          <div class="section__heading">
+            <p class="eyebrow"><span class="dot"></span> Featured</p>
+            <h2 class="section__title">Top benefits of WFH<span class="section__title-accent">for software engineers</span></h2>
+          </div>
+          <a class="section__link" href="#standings">Full breakdown <span aria-hidden="true">→</span></a>
         </header>
 
         <div class="card-grid">
           <!-- Large lead card -->
           <article class="news-card news-card--lead">
             <div class="news-card__media">
-              <img loading="lazy" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1400&q=65" alt="A desk beside a window in the morning light" />
+              <img loading="lazy" src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1400&q=65" alt="A desk beside a window in the morning light" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--red">01 · Time</span>
+              <span class="tag">01 · Time</span>
               <h3>Saves commuting time</h3>
               <p>No daily travel, traffic, or crowded trains. Bank the saved hours for sleep, the gym, DSA practice, or personal projects.</p>
             </div>
@@ -175,7 +280,7 @@
               <img loading="lazy" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=65" alt="Code on a screen in a dim room" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--red">02 · Focus</span>
+              <span class="tag">02 · Focus</span>
               <h3>Better focus for deep coding</h3>
               <p>Debugging production issues, reading unfamiliar code, and designing solutions need uninterrupted concentration. A quieter room helps.</p>
             </div>
@@ -186,7 +291,7 @@
               <img loading="lazy" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=65" alt="A simple workspace with a notebook and coffee" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--dark">03 · Money</span>
+              <span class="tag">03 · Money</span>
               <h3>Reduced expenses</h3>
               <p>Save on commuting, office lunches, coffee, and the small daily costs that quietly add up across the month.</p>
             </div>
@@ -197,7 +302,7 @@
               <img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=65" alt="A team collaborating over laptops" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--dark">04 · Balance</span>
+              <span class="tag">04 · Balance</span>
               <h3>Better work-life balance</h3>
               <p>More flexibility for meals, exercise, adequate sleep, and time with family — without rearranging your whole day.</p>
             </div>
@@ -208,7 +313,7 @@
               <img loading="lazy" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=65" alt="A study group working together around a table" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--dark">05 · Growth</span>
+              <span class="tag">05 · Growth</span>
               <h3>More time for upskilling</h3>
               <p>Invest the saved commute in DSA, system design, backend work, and interview prep without stretching your day out.</p>
             </div>
@@ -219,7 +324,7 @@
               <img loading="lazy" src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=65" alt="A mechanical keyboard and monitor on a clean desk" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--dark">06 · Setup</span>
+              <span class="tag">06 · Setup</span>
               <h3>Your own development setup</h3>
               <p>Your preferred keyboard, monitor arrangement, terminal, and IDE — configured for long, comfortable coding sessions.</p>
             </div>
@@ -230,7 +335,7 @@
               <img loading="lazy" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=65" alt="Two developers pairing on a difficult problem" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--dark">07 · Energy</span>
+              <span class="tag">07 · Energy</span>
               <h3>Less commuting fatigue</h3>
               <p>Arriving at your desk without a tiring journey keeps your energy and patience steady while troubleshooting complex bugs.</p>
             </div>
@@ -241,7 +346,7 @@
               <img loading="lazy" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=65" alt="A flexible home office with a laptop and plant" />
             </div>
             <div class="news-card__body">
-              <span class="tag tag--dark">08 · Life</span>
+              <span class="tag">08 · Life</span>
               <h3>Flexibility for personal responsibilities</h3>
               <p>Coordinate household needs and appointments more easily while still meeting your work commitments.</p>
             </div>
@@ -251,17 +356,21 @@
     </section>
 
     <!-- ============ COMPARISON / STANDINGS ============ -->
-    <section class="section section--alt" id="compare">
+    <section class="section" id="standings">
       <div class="shell">
         <header class="section__head">
-          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Head to head</p>
-          <h2 class="section__title">Office vs WFH<span class="section__title-accent">for a software engineer</span></h2>
+          <div class="section__heading">
+            <p class="eyebrow"><span class="dot"></span> Head to head</p>
+            <h2 class="section__title">Championship standings<span class="section__title-accent">Office vs WFH</span></h2>
+          </div>
+          <p class="section__hint section__hint--desktop">Scroll the timing board →</p>
         </header>
 
         <div class="table-wrap">
           <table class="compare-table">
             <thead>
               <tr>
+                <th scope="col" class="compare-table__pos">Pos.</th>
                 <th scope="col" class="compare-table__factor">Factor</th>
                 <th scope="col" class="is-wfh">WFH</th>
                 <th scope="col">Office</th>
@@ -269,34 +378,40 @@
             </thead>
             <tbody>
               <tr>
+                <td class="compare-table__pos">01</td>
                 <th scope="row">Deep coding</th>
-                <td class="is-wfh"><span class="pill pill--win">Often easier</span> with fewer interruptions</td>
+                <td class="is-wfh"><span class="pill">P1</span> Often easier, with fewer interruptions</td>
                 <td>Depends on the office environment</td>
               </tr>
               <tr>
+                <td class="compare-table__pos">02</td>
                 <th scope="row">Collaboration</th>
                 <td class="is-wfh">Calls, chat, screen sharing</td>
-                <td>Easier spontaneous discussions</td>
+                <td><span class="pill pill--muted">P1</span> Easier spontaneous discussions</td>
               </tr>
               <tr>
+                <td class="compare-table__pos">03</td>
                 <th scope="row">Commute</th>
-                <td class="is-wfh"><span class="pill pill--win">None</span> — no travel time or cost</td>
+                <td class="is-wfh"><span class="pill">P1</span> None — no travel time or cost</td>
                 <td>Travel time and cost</td>
               </tr>
               <tr>
+                <td class="compare-table__pos">04</td>
                 <th scope="row">Learning</th>
                 <td class="is-wfh">Self-directed</td>
-                <td>Easier to observe teammates</td>
+                <td><span class="pill pill--muted">P1</span> Easier to observe teammates</td>
               </tr>
               <tr>
+                <td class="compare-table__pos">05</td>
                 <th scope="row">Work-life balance</th>
                 <td class="is-wfh">More flexibility, but boundaries matter</td>
                 <td>Clearer separation for some people</td>
               </tr>
               <tr>
+                <td class="compare-table__pos">06</td>
                 <th scope="row">Career visibility</th>
                 <td class="is-wfh">Requires proactive communication</td>
-                <td>More informal face time</td>
+                <td><span class="pill pill--muted">P1</span> More informal face time</td>
               </tr>
             </tbody>
           </table>
@@ -306,14 +421,14 @@
     </section>
 
     <!-- ============ WHY IT MATTERS / SPLIT ============ -->
-    <section class="section" id="setup">
+    <section class="section section--alt" id="setup">
       <div class="shell split">
         <div class="split__media">
-          <img loading="lazy" src="https://images.unsplash.com/photo-1587440871875-191322ee64b0?auto=format&fit=crop&w=1200&q=65" alt="A warm home office corner with a large monitor" />
+          <img loading="lazy" src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1200&q=65" alt="A warm home office corner with a large monitor" />
           <span class="split__badge">Your setup, your rules</span>
         </div>
         <div class="split__body">
-          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Why it matters for you</p>
+          <p class="eyebrow"><span class="dot"></span> Why it matters for you</p>
           <h2 class="section__title section__title--left">Built for payment integrations and backend work</h2>
           <p>
             Debugging payment flows, reviewing API responses, working through integration
@@ -332,31 +447,33 @@
     </section>
 
     <!-- ============ ROUTINE ============ -->
-    <section class="section section--alt" id="routine">
+    <section class="section" id="routine">
       <div class="shell">
         <header class="section__head">
-          <p class="eyebrow eyebrow--dark"><span class="dot"></span> The race plan</p>
-          <h2 class="section__title">Turn the saved commute<span class="section__title-accent">into a sustainable routine</span></h2>
+          <div class="section__heading">
+            <p class="eyebrow"><span class="dot"></span> The race plan</p>
+            <h2 class="section__title">Turn the saved commute<span class="section__title-accent">into a sustainable routine</span></h2>
+          </div>
         </header>
 
         <ol class="timeline">
           <li class="timeline__item">
-            <span class="timeline__time">30–45 min</span>
+            <span class="timeline__time">Session 01 · 30–45 min</span>
             <h3>DSA or interview preparation</h3>
             <p>A short, consistent block beats an exhausting marathon crammed in after work.</p>
           </li>
           <li class="timeline__item">
-            <span class="timeline__time">30–60 min</span>
+            <span class="timeline__time">Session 02 · 30–60 min</span>
             <h3>Gym or other exercise</h3>
             <p>The movement you used to get walking to a station — made deliberate and better.</p>
           </li>
           <li class="timeline__item">
-            <span class="timeline__time">Focus block</span>
+            <span class="timeline__time">Session 03 · Focus block</span>
             <h3>Complex development tasks</h3>
             <p>Reserve your sharpest hours for debugging and designing the hard parts.</p>
           </li>
           <li class="timeline__item">
-            <span class="timeline__time">Adequate rest</span>
+            <span class="timeline__time">Session 04 · Parc fermé</span>
             <h3>Sleep — not more work</h3>
             <p>Avoid turning saved commute time into additional working hours. That's the trap.</p>
           </li>
@@ -380,8 +497,10 @@
     <section class="section" id="faq">
       <div class="shell">
         <header class="section__head">
-          <p class="eyebrow eyebrow--dark"><span class="dot"></span> Pit wall</p>
-          <h2 class="section__title">Frequently asked<span class="section__title-accent">questions</span></h2>
+          <div class="section__heading">
+            <p class="eyebrow"><span class="dot"></span> Pit wall</p>
+            <h2 class="section__title">Frequently asked<span class="section__title-accent">questions</span></h2>
+          </div>
         </header>
 
         <div class="faq">
@@ -412,12 +531,13 @@
         <div class="cta__scrim"></div>
       </div>
       <div class="shell cta__inner">
+        <p class="eyebrow"><span class="dot"></span> Join the grid</p>
         <h2>Ready to trade the commute<br />for the work?</h2>
         <p>Get the WFH One checklist — deliverable-first habits, a focus-block routine, and a setup guide for engineers.</p>
         <form class="cta__form" onsubmit="return false;">
           <label class="sr-only" for="cta-email">Email address</label>
           <input id="cta-email" type="email" placeholder="you@example.com" autocomplete="email" required />
-          <button class="btn btn--primary" type="submit">Get the checklist</button>
+          <button class="btn btn--light" type="submit">Get the checklist</button>
         </form>
         <p class="cta__fine">No commute required. Unsubscribe anytime.</p>
       </div>
@@ -429,10 +549,12 @@
   <footer class="site-footer">
     <div class="shell site-footer__top">
       <div class="site-footer__brand">
-        <span class="brand__mark brand__mark--lg" aria-hidden="true">
-          <svg viewBox="0 0 64 30"><path d="M2 22h8l6-14h9l-4 8h7l3-8h9l-6 14h8l4-8h8l-6 14H2z"/></svg>
-        </span>
-        <span class="brand__word">WFH&nbsp;One</span>
+        <a class="brand" href="#top">
+          <span class="brand__mark brand__mark--lg" aria-hidden="true">
+            <svg viewBox="0 0 64 30"><path d="M2 22h8l6-14h9l-4 8h7l3-8h9l-6 14h8l4-8h8l-6 14H2z"/></svg>
+          </span>
+          <span class="brand__word">WFH&nbsp;ONE</span>
+        </a>
         <p>The remote-work championship — less commuting, more deep work.</p>
         <div class="socials">
           <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
@@ -451,16 +573,17 @@
         <a href="#benefits">Upskilling time</a>
       </nav>
 
-      <nav class="site-footer__col" aria-label="Compare">
-        <h3>Compare</h3>
-        <a href="#compare">WFH vs Office</a>
-        <a href="#compare">Collaboration</a>
-        <a href="#compare">Learning</a>
-        <a href="#compare">Career visibility</a>
+      <nav class="site-footer__col" aria-label="Championship">
+        <h3>Championship</h3>
+        <a href="#schedule">Race calendar</a>
+        <a href="#standings">WFH vs Office</a>
+        <a href="#standings">Collaboration</a>
+        <a href="#standings">Learning</a>
+        <a href="#standings">Career visibility</a>
       </nav>
 
       <nav class="site-footer__col" aria-label="Plan">
-        <h3>Plan</h3>
+        <h3>Race plan</h3>
         <a href="#routine">Daily routine</a>
         <a href="#setup">Your setup</a>
         <a href="#faq">FAQ</a>
